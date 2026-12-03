@@ -32,6 +32,7 @@ Auto-compiled from the bundled bibliography. If you spot a mistake, please open 
 
 | Venue / Year | Title | Project / Code | New Dataset (modality) |
 |---|---|---|---|
+| ![](https://img.shields.io/badge/AAAI%202027-e74c3c) | [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment](https://arxiv.org/pdf/2612.03213) (Skill Assessment; Egocentric AQA, Cross-View Learning, Procedure Alignment, Reference-Guided AQA, Contrastive Learning) | [![](https://img.shields.io/github/stars/wd113846-ship-it/FollowThePro.svg?style=social&label=&logo=github)](https://github.com/wd113846-ship-it/FollowThePro) |  |
 | ![](https://img.shields.io/badge/CVIU%202027-f1c40f) | [Suppress Uncertainty in Action Quality Assessment](https://linkinghub.elsevier.com/retrieve/pii/S1077314226003632) (Uncertainty) |  |  |
 | ![](https://img.shields.io/badge/NeuralNetworks%202027-f1c40f) | [Enhancing Action Quality Assessment via Multi-Level Action Difference Learning](https://linkinghub.elsevier.com/retrieve/pii/S0893608026012049) (Sports, Skill Assessment; Contrastive AQA, Fine-Grained AQA, Long-Term AQA) | [![](https://img.shields.io/github/stars/XuHuangbiao/MADL.svg?style=social&label=&logo=github)](https://github.com/XuHuangbiao/MADL) |  |
 | ![](https://img.shields.io/badge/Neurocomputing%202027-2ecc71) | [Cognitive Parsing Network for Action Quality Assessment](https://linkinghub.elsevier.com/retrieve/pii/S0925231226029681) (Sports; Fine-Grained AQA, Semantic Parsing, LLM-Guided AQA) |  |  |
@@ -203,4 +204,4 @@ Auto-compiled from the bundled bibliography. If you spot a mistake, please open 
 | ![](https://img.shields.io/badge/ECCV%202014-f1c40f) | [Assessing the Quality of Actions](https://link.springer.com/chapter/10.1007/978-3-319-10599-4_36) (Sports; Diving, Vault) |  |  |
 | ![](https://img.shields.io/badge/MICCAIW%202014-4682B4) | [JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS): A Surgical Activity Dataset for Human Motion Modeling](https://cirl.lcsr.jhu.edu/wp-content/uploads/2015/11/JIGSAWS.pdf) (Skill Assessment) | [![Project](https://img.shields.io/badge/-Project-white?style=social&logo=googlechrome&logoColor=black)](https://cirl.lcsr.jhu.edu/research/hmm/datasets/jigsaws_release) | JIGSAWS<br><span style='font-size:90%;color:gray'>RGB, Kinematics</span> |
 
-Total entries: 170
+Total entries: 171
